@@ -71,7 +71,7 @@ I work on data cleaning, analysis, visualization, and building dashboards to sup
 
 ## 📫 Connect With Me
 
-LinkedIn: Add your LinkedIn link  
-Email: Add your email
+LinkedIn: https://www.linkedin.com/in/nihalshaikh1/
+Email: nihalshaikh.analyst@gmail.com
 
 ⭐ Thanks for visiting my profile!
