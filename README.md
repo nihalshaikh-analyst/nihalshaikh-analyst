@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 ## Data Analyst | SQL | Python | Power BI | Excel
 
-Welcome to my GitHub profile! 🚀
+Welcome to my GitHub profile! 
 
 I am a passionate Data Analyst who loves transforming raw data into meaningful insights. 
 I work on data cleaning, analysis, visualization, and building dashboards to support data-driven decisions.
