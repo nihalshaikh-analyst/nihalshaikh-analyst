@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **nihalshaikh-analyst/nihalshaikh-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,24 +14,24 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi, I'm Nihal Shaikh 👋
+## Hi, I'm Nihal Shaikh 👋
 
-## 📊 Data Analyst | SQL | Python | Power BI | Excel
+## Data Analyst | SQL | Python | Power BI | Excel
 
 Welcome to my GitHub profile! 🚀
 
 I am a passionate Data Analyst who loves transforming raw data into meaningful insights. 
 I work on data cleaning, analysis, visualization, and building dashboards to support data-driven decisions.
 
-## 🧑‍💻 About Me
+## About Me
 
-- 🔭 Currently working on Data Analytics projects
-- 🌱 Learning advanced SQL, Python, Power BI & Data Visualization
-- 📊 Interested in Business Intelligence and Data Storytelling
-- 💡 Love solving problems using data
-- 🤝 Open to collaborating on Data Analytics projects
+- Currently working on Data Analytics projects
+- Learning advanced SQL, Python, Power BI & Data Visualization
+- Interested in Business Intelligence and Data Storytelling
+- Love solving problems using data
+-  Open to collaborating on Data Analytics projects
 
-## 🛠️ Skills
+## Skills
 
 **Programming & Query Languages**
 - SQL
@@ -54,24 +54,24 @@ I work on data cleaning, analysis, visualization, and building dashboards to sup
 - Exploratory Data Analysis (EDA)
 - Business Insights
 
-## 📂 Featured Projects
+## Featured Projects
 
-📌 Sales Analysis Dashboard  
+* Sales Analysis Dashboard  
 - Created insights from sales data using SQL & Power BI
 
-📌 Customer Data Analysis  
+* Customer Data Analysis  
 - Performed data cleaning and analysis using Python
 
-📌 SQL Practice Projects  
+* SQL Practice Projects  
 - Advanced queries, joins, CTEs, and case statements
 
-## 📈 What I Believe
+## What I Believe
 
-"Data tells a story — my goal is to find it and present it clearly."
+"Data tells a story - my goal is to find it and present it clearly. :)"
 
-## 📫 Connect With Me
+## Connect With Me
 
 LinkedIn: https://www.linkedin.com/in/nihalshaikh1/
 Email: nihalshaikh.analyst@gmail.com
 
-⭐ Thanks for visiting my profile!
+- Thanks for visiting my profile!
